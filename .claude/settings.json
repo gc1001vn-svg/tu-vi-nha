@@ -78,7 +78,7 @@
     "android-widget-builder": "user-invocable-only",
     "artifact-emulator": "user-invocable-only",
     "iphone-widget-builder": "user-invocable-only",
-    "video-making": "user-invocable-only"
+    "video-making": "off"
   },
   "enabledPlugins": {
     "cowork-plugin-management@synced": false,
