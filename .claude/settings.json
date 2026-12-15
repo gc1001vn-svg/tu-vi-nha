@@ -1,27 +1,5 @@
 {
   "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/dau_phien.mjs",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/nhac_kho.mjs",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "Edit|Write|NotebookEdit|Bash",
@@ -32,55 +10,15 @@
             "timeout": 10
           }
         ]
-      },
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/chan_vong_vo_han.mjs",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Read",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/chan_doc_lon.mjs",
-            "timeout": 10
-          }
-        ]
       }
     ],
     "PostToolUse": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/ghi_so_lenh.mjs",
-            "timeout": 10
-          }
-        ]
-      },
       {
         "matcher": "Bash",
         "hooks": [
           {
             "type": "command",
             "command": "node $CLAUDE_PROJECT_DIR/scripts/chan_file_khoa.mjs",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node $CLAUDE_PROJECT_DIR/scripts/chan_bao_xong.mjs",
             "timeout": 10
           }
         ]
@@ -136,7 +74,11 @@
     "anthropic-skills:ponytail-gain": "off",
     "anthropic-skills:ponytail-help": "off",
     "anthropic-skills:ponytail-review": "off",
-    "anthropic-skills:deep-research": "off"
+    "anthropic-skills:deep-research": "off",
+    "android-widget-builder": "user-invocable-only",
+    "artifact-emulator": "user-invocable-only",
+    "iphone-widget-builder": "user-invocable-only",
+    "video-making": "user-invocable-only"
   },
   "enabledPlugins": {
     "cowork-plugin-management@synced": false,
